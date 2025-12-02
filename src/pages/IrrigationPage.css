@@ -1,0 +1,342 @@
+.irrigation-page {
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    animation: fadeIn 0.5s ease-out;
+  }
+  
+  .page-header {
+    background: linear-gradient(135deg, #FF9800 0%, #FFB74D 100%);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    color: white;
+  }
+  
+  .page-header h1 {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .tabs-container {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    background: white;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .tab-btn {
+    flex: 1;
+    padding: 1rem;
+    border: none;
+    background: var(--light-cream);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-weight: 500;
+    transition: all var(--transition-normal);
+  }
+  
+  .tab-btn.active {
+    background: var(--warning-orange);
+    color: white;
+  }
+  
+  .tab-btn:hover:not(.active) {
+    background: #e0e0e0;
+  }
+  
+  /* Schedule Section */
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  
+  .create-btn {
+    background: var(--warning-orange);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all var(--transition-normal);
+  }
+  
+  .create-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  
+  .schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .schedule-card {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-md);
+    border-left: 4px solid var(--warning-orange);
+  }
+  
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 1rem;
+  }
+  
+  .status-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+  }
+  
+  .status-badge.aktif {
+    background: var(--safe-green);
+    color: white;
+  }
+  
+  .status-badge.penuh {
+    background: var(--gray);
+    color: white;
+  }
+  
+  .card-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .detail-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--gray);
+  }
+  
+  .participants-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .progress-container {
+    flex: 1;
+  }
+  
+  .progress-label {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    color: var(--gray);
+  }
+  
+  .progress-bar {
+    height: 8px;
+    background: var(--light-cream);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  
+  .progress-fill {
+    height: 100%;
+    background: var(--warning-orange);
+    border-radius: 4px;
+  }
+  
+  .join-btn {
+    background: var(--primary-green);
+    color: white;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+  }
+  
+  .join-btn.disabled {
+    background: var(--gray);
+    cursor: not-allowed;
+  }
+  
+  .join-btn:hover:not(.disabled) {
+    background: var(--secondary-green);
+    transform: translateY(-2px);
+  }
+  
+  /* History Section */
+  .history-section {
+    animation: fadeIn 0.5s ease-out;
+  }
+  
+  .stats-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .history-list {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-md);
+  }
+  
+  .history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid var(--light-cream);
+  }
+  
+  .history-item:last-child {
+    border-bottom: none;
+  }
+  
+  .status-complete {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--safe-green);
+    font-weight: 500;
+  }
+  
+  /* Participants Section */
+  .participants-section {
+    animation: fadeIn 0.5s ease-out;
+  }
+  
+  .leaderboard {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow-md);
+  }
+  
+  .participant-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    border-bottom: 1px solid var(--light-cream);
+  }
+  
+  .participant-row:last-child {
+    border-bottom: none;
+  }
+  
+  .rank {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--warning-orange);
+    width: 40px;
+  }
+  
+  .participant-info {
+    flex: 1;
+  }
+  
+  .participant-name {
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+  }
+  
+  .participant-role {
+    font-size: 0.9rem;
+    color: var(--gray);
+  }
+  
+  .contributions {
+    text-align: center;
+  }
+  
+  .contribution-count {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-green);
+  }
+  
+  .contribution-label {
+    font-size: 0.8rem;
+    color: var(--gray);
+  }
+  
+  .invite-section {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-md);
+    text-align: center;
+  }
+  
+  .share-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  
+  .share-btn {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    font-weight: 500;
+    transition: all var(--transition-normal);
+  }
+  
+  .share-btn.whatsapp {
+    background: #25D366;
+    color: white;
+  }
+  
+  .share-btn.telegram {
+    background: #0088CC;
+    color: white;
+  }
+  
+  .share-btn.print {
+    background: var(--gray);
+    color: white;
+  }
+  
+  .share-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  
+  @media (max-width: 768px) {
+    .tabs-container {
+      flex-direction: column;
+    }
+    
+    .schedule-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .share-buttons {
+      flex-direction: column;
+    }
+  }

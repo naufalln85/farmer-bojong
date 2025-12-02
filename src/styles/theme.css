@@ -1,0 +1,36 @@
+/* 🌾 TEMA WARNA PERTANIAN */
+:root {
+    /* Warna Utama */
+    --primary-green: #2E8B57;
+    --secondary-green: #3CB371;
+    --light-green: #90EE90;
+    --earth-brown: #8B4513;
+    --sun-yellow: #FFD700;
+    --sky-blue: #87CEEB;
+    
+    /* Warna Netral */
+    --cream: #FFF8DC;
+    --light-cream: #FAF3E0;
+    --dark-brown: #5D4037;
+    --gray: #757575;
+    
+    /* Warna Status */
+    --danger-red: #DC3545;
+    --warning-orange: #FF9800;
+    --safe-green: #4CAF50;
+    --info-blue: #2196F3;
+    
+    /* Shadows & Effects */
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+    --shadow-md: 0 4px 8px rgba(0,0,0,0.15);
+    --shadow-lg: 0 8px 16px rgba(0,0,0,0.2);
+    
+    /* Border Radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+}
